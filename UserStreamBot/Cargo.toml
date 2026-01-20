@@ -1,0 +1,13 @@
+[package]
+name = "UserStreamBot"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+binance = { path = "../Binance Rust" }
+hex = "0.4"
+ed25519-dalek = { version = "2.2", features = ["pkcs8", "asm"] }
+base64 = "0.22"
+pem = "3"
+pkcs8 = "0.10.2"
+anyhow = "1.0.1"

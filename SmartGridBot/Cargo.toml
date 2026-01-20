@@ -1,0 +1,7 @@
+[package]
+name = "smart_grid_bot"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+binance = { path = "../Binance Rust" }

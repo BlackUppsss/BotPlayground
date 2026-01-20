@@ -1,0 +1,10 @@
+[build]
+# Optimasi untuk CPU native - dapat meningkatkan performa signing
+rustflags = ["-C", "target-cpu=native"]
+
+[profile.release]
+# Optimasi release build
+opt-level = 3
+lto = true
+codegen-units = 1
+
